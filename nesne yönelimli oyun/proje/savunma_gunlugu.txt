@@ -1,0 +1,94 @@
+--- SIMULASYON BASLADI (Logger) ----
+[2025/12/04 01:07:54] Simulasyon basladi. Baslangic Can: 100.0, Para: 200.0
+[2025/12/04 01:08:03] Kullanıcı, (301.0, 469.0) konumuna 'TurretTower-3133' inşa etti. Kalan Para: 150.0
+[2025/12/04 01:08:06] Kullanıcı, (217.0, 484.0) konumuna 'TurretTower-6700' inşa etti. Kalan Para: 100.0
+[2025/12/04 01:08:08] Kullanıcı, (231.0, 565.0) konumuna 'TurretTower-8834' inşa etti. Kalan Para: 50.0
+[2025/12/04 01:08:10] === DALGA 1 BAŞLADI ===
+[2025/12/04 01:08:10] -> Düşman 'Standart-ID101' (BasicZombie) sahaya girdi.
+[2025/12/04 01:08:12] -> Düşman 'Standart-ID102' (BasicZombie) sahaya girdi.
+[2025/12/04 01:08:12] Kule 'TurretTower-3133' (Okçu) -> Hedef: Standart-ID101 | Net Hasar: 10,00 | Kalan Can: 40,00
+[2025/12/04 01:08:13] Kule 'TurretTower-6700' (Okçu) -> Hedef: Standart-ID101 | Net Hasar: 10,00 | Kalan Can: 30,00
+[2025/12/04 01:08:13] Kule 'TurretTower-3133' (Okçu) -> Hedef: Standart-ID101 | Net Hasar: 10,00 | Kalan Can: 20,00
+[2025/12/04 01:08:14] -> Düşman 'Zirhli-ID103' (ArmoredZombie) sahaya girdi.
+[2025/12/04 01:08:14] Kule 'TurretTower-8834' (Okçu) -> Hedef: Standart-ID101 | Net Hasar: 10,00 | Kalan Can: 10,00
+[2025/12/04 01:08:14] Kule 'TurretTower-6700' (Okçu) -> Hedef: Standart-ID101 | Net Hasar: 10,00 | Kalan Can: 0,00
+[2025/12/04 01:08:14] X Düşman 'Standart-ID101' öldü. Ödül +10. Toplam Para: 60.0
+[2025/12/04 01:08:14] Kule 'TurretTower-3133' (Okçu) -> Hedef: Standart-ID102 | Net Hasar: 10,00 | Kalan Can: 40,00
+[2025/12/04 01:08:15] Kule 'TurretTower-6700' (Okçu) -> Hedef: Standart-ID102 | Net Hasar: 10,00 | Kalan Can: 30,00
+[2025/12/04 01:08:15] Kule 'TurretTower-8834' (Okçu) -> Hedef: Standart-ID102 | Net Hasar: 10,00 | Kalan Can: 20,00
+[2025/12/04 01:08:15] Kule 'TurretTower-3133' (Okçu) -> Hedef: Standart-ID102 | Net Hasar: 10,00 | Kalan Can: 10,00
+[2025/12/04 01:08:16] -> Düşman 'Ucan-ID104' (ZombieRaven) sahaya girdi.
+[2025/12/04 01:08:16] Kule 'TurretTower-6700' (Okçu) -> Hedef: Standart-ID102 | Net Hasar: 10,00 | Kalan Can: 0,00
+[2025/12/04 01:08:16] X Düşman 'Standart-ID102' öldü. Ödül +10. Toplam Para: 70.0
+[2025/12/04 01:08:17] Kule 'TurretTower-3133' (Okçu) -> Hedef: Ucan-ID104 | Net Hasar: 10,00 | Kalan Can: 40,00
+[2025/12/04 01:08:17] Kule 'TurretTower-6700' (Okçu) -> Hedef: Ucan-ID104 | Net Hasar: 10,00 | Kalan Can: 30,00
+[2025/12/04 01:08:18] Kule 'TurretTower-8834' (Okçu) -> Hedef: Ucan-ID104 | Net Hasar: 10,00 | Kalan Can: 20,00
+[2025/12/04 01:08:18] Kule 'TurretTower-3133' (Okçu) -> Hedef: Ucan-ID104 | Net Hasar: 10,00 | Kalan Can: 10,00
+[2025/12/04 01:08:18] Kule 'TurretTower-6700' (Okçu) -> Hedef: Ucan-ID104 | Net Hasar: 10,00 | Kalan Can: 0,00
+[2025/12/04 01:08:18] X Düşman 'Ucan-ID104' öldü. Ödül +15. Toplam Para: 85.0
+[2025/12/04 01:08:19] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 71,84
+[2025/12/04 01:08:19] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 68,67
+[2025/12/04 01:08:20] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 65,51
+[2025/12/04 01:08:20] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 62,34
+[2025/12/04 01:08:20] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 59,18
+[2025/12/04 01:08:21] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 56,01
+[2025/12/04 01:08:21] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 52,85
+[2025/12/04 01:08:21] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 49,68
+[2025/12/04 01:08:22] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 46,52
+[2025/12/04 01:08:23] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 43,35
+[2025/12/04 01:08:23] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 40,19
+[2025/12/04 01:08:24] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID103 | Net Hasar: 3,16 | Kalan Can: 37,03
+[2025/12/04 01:08:28] !! Düşman ÜSSE ULAŞTI! 'Zirhli-ID103'. Oyuncu Canı: 90.0 (-10)
+[2025/12/04 01:08:28] === Dalga 1 Tamamlandı. ===
+[2025/12/04 01:08:28] Bir sonraki dalga için hazırsınız. 'Başlat' butonuna basın.
+[2025/12/04 01:08:33] Kullanıcı, (461.0, 512.0) konumuna 'NetThrowerTower-3367' inşa etti. Kalan Para: 15.0
+[2025/12/04 01:08:34] === DALGA 2 BAŞLADI ===
+[2025/12/04 01:08:34] -> Düşman 'Standart-ID201' (BasicZombie) sahaya girdi.
+[2025/12/04 01:08:36] -> Düşman 'Zirhli-ID202' (ArmoredZombie) sahaya girdi.
+[2025/12/04 01:08:36] Kule 'TurretTower-3133' (Okçu) -> Hedef: Standart-ID201 | Net Hasar: 10,00 | Kalan Can: 40,00
+[2025/12/04 01:08:36] Kule 'NetThrowerTower-3367' (Buz) -> Hedef: Standart-ID201 | Yavaşlatıldı!
+[2025/12/04 01:08:37] Kule 'TurretTower-6700' (Okçu) -> Hedef: Standart-ID201 | Net Hasar: 10,00 | Kalan Can: 15,00
+[2025/12/04 01:08:37] Kule 'TurretTower-3133' (Okçu) -> Hedef: Standart-ID201 | Net Hasar: 10,00 | Kalan Can: 5,00
+[2025/12/04 01:08:38] -> Düşman 'Ucan-ID203' (ZombieRaven) sahaya girdi.
+[2025/12/04 01:08:38] Kule 'TurretTower-6700' (Okçu) -> Hedef: Standart-ID201 | Net Hasar: 10,00 | Kalan Can: 0,00
+[2025/12/04 01:08:38] X Düşman 'Standart-ID201' öldü. Ödül +10. Toplam Para: 25.0
+[2025/12/04 01:08:39] -> Düşman 'Zirhli-ID204' (ArmoredZombie) sahaya girdi.
+[2025/12/04 01:08:39] Kule 'TurretTower-3133' (Okçu) -> Hedef: Ucan-ID203 | Net Hasar: 10,00 | Kalan Can: 40,00
+[2025/12/04 01:08:39] Kule 'NetThrowerTower-3367' (Buz) -> Hedef: Ucan-ID203 | Yavaşlatıldı!
+[2025/12/04 01:08:40] Kule 'TurretTower-6700' (Okçu) -> Hedef: Ucan-ID203 | Net Hasar: 10,00 | Kalan Can: 15,00
+[2025/12/04 01:08:40] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 71,79
+[2025/12/04 01:08:40] -> Düşman 'Standart-ID205' (BasicZombie) sahaya girdi.
+[2025/12/04 01:08:41] Kule 'TurretTower-6700' (Okçu) -> Hedef: Ucan-ID203 | Net Hasar: 10,00 | Kalan Can: 5,00
+[2025/12/04 01:08:41] Kule 'TurretTower-8834' (Okçu) -> Hedef: Ucan-ID203 | Net Hasar: 10,00 | Kalan Can: 0,00
+[2025/12/04 01:08:41] X Düşman 'Ucan-ID203' öldü. Ödül +15. Toplam Para: 40.0
+[2025/12/04 01:08:41] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 68,59
+[2025/12/04 01:08:42] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 65,38
+[2025/12/04 01:08:42] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 62,18
+[2025/12/04 01:08:42] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 58,97
+[2025/12/04 01:08:43] Kule 'NetThrowerTower-3367' (Buz) -> Hedef: Standart-ID205 | Yavaşlatıldı!
+[2025/12/04 01:08:43] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 55,77
+[2025/12/04 01:08:43] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 52,56
+[2025/12/04 01:08:43] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 49,36
+[2025/12/04 01:08:44] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 46,15
+[2025/12/04 01:08:44] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID204 | Net Hasar: 3,13 | Kalan Can: 71,88
+[2025/12/04 01:08:44] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 42,95
+[2025/12/04 01:08:45] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 39,74
+[2025/12/04 01:08:45] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 36,54
+[2025/12/04 01:08:45] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID202 | Net Hasar: 3,21 | Kalan Can: 33,33
+[2025/12/04 01:08:46] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID204 | Net Hasar: 3,13 | Kalan Can: 68,75
+[2025/12/04 01:08:46] Kule 'NetThrowerTower-3367' (Buz) -> Hedef: Zirhli-ID202 | Yavaşlatıldı!
+[2025/12/04 01:08:46] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID204 | Net Hasar: 3,13 | Kalan Can: 65,63
+[2025/12/04 01:08:46] Kule 'TurretTower-8834' (Okçu) -> Hedef: Standart-ID205 | Net Hasar: 10,00 | Kalan Can: 25,00
+[2025/12/04 01:08:47] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID204 | Net Hasar: 3,13 | Kalan Can: 62,50
+[2025/12/04 01:08:47] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID204 | Net Hasar: 3,13 | Kalan Can: 59,38
+[2025/12/04 01:08:48] Kule 'TurretTower-6700' (Okçu) -> Hedef: Zirhli-ID204 | Net Hasar: 3,13 | Kalan Can: 56,25
+[2025/12/04 01:08:48] Kule 'NetThrowerTower-3367' (Buz) -> Hedef: Standart-ID205 | Yavaşlatıldı!
+[2025/12/04 01:08:48] Kule 'TurretTower-3133' (Okçu) -> Hedef: Zirhli-ID204 | Net Hasar: 3,13 | Kalan Can: 53,13
+[2025/12/04 01:08:48] Kule 'TurretTower-8834' (Okçu) -> Hedef: Zirhli-ID204 | Net Hasar: 3,13 | Kalan Can: 50,00
+[2025/12/04 01:08:50] Kule 'NetThrowerTower-3367' (Buz) -> Hedef: Zirhli-ID202 | Yavaşlatıldı!
+[2025/12/04 01:08:50] !! Düşman ÜSSE ULAŞTI! 'Standart-ID205'. Oyuncu Canı: 85.0 (-5)
+[2025/12/04 01:08:52] Kule 'NetThrowerTower-3367' (Buz) -> Hedef: Zirhli-ID204 | Yavaşlatıldı!
+[2025/12/04 01:08:53] !! Düşman ÜSSE ULAŞTI! 'Zirhli-ID202'. Oyuncu Canı: 75.0 (-10)
+[2025/12/04 01:08:54] !! Düşman ÜSSE ULAŞTI! 'Zirhli-ID204'. Oyuncu Canı: 65.0 (-10)
+[2025/12/04 01:08:54] === Dalga 2 Tamamlandı. ===
+[2025/12/04 01:08:54] TÜM DALGALAR TEMİZLENDİ! OYUNU KAZANDINIZ! (Kalan Can: 65.0)
